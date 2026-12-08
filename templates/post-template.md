@@ -6,6 +6,7 @@ channels:                   # Delete the ones not used
   - facebook-page
   - linkedin-page
   - nadi-community-group    # Post manually; Buffer can't post to groups
+pillar: proof-of-work      # proof-of-work | tip | offer | story
 campaign: none              # e.g. hospitality-outreach, google-reviews
 images:
   - image-1.jpg
@@ -17,13 +18,24 @@ posted_links:               # Links to the live posts
 
 Write the caption here.
 
-📞 Call/Viber: 846 3328
-📍 Nadi, Fiji
-#12NetSolution #CCTV #WiFi #Nadi #Fiji
+📞 +679 846 3328 · 🌐 www.12netsolution.com
+#12NetSolution #CCTV #Networking #ITSupport #Nadi #FijiBusiness
 
 ## Caption — LinkedIn
 
 Slightly more formal version here.
+
+## Brand check (docs/brand-sop.md, section 4)
+
+- [ ] Only palette colours: Gold #F59E0B · Espresso #332519 · Cream #F4EEE3 · Ink #2E2318 · White
+- [ ] Arial / Liberation Sans, bold headings
+- [ ] Correct logo file, not stretched or recoloured
+- [ ] "12Net Solution" spelled correctly
+- [ ] Contact block exact, no bank details
+- [ ] Right size (default 1080 × 1080)
+- [ ] One clear call to action
+- [ ] Client privacy respected
+- [ ] Spelling checked
 
 ## Notes
 

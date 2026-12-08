@@ -1,8 +1,10 @@
 # Posting workflow
 
 1. **Idea** — Waqa gives the idea (and any photo) in chat.
-2. **Create** — Claude makes the post folder with `scripts/new-post.sh`, adds the
-   image and writes the captions in `post.md` (`status: draft`).
+2. **Create** — Claude makes the post folder with `scripts/new-post.sh`, builds the
+   image from `templates/images/post-frame-1080.png` and writes the captions in
+   `post.md` (`status: draft`). Everything follows [brand-sop.md](brand-sop.md).
+   The brand check in `post.md` must be fully ticked before step 3.
 3. **Approve** — Waqa reviews and says yes → `status: approved`.
 4. **Push** — The folder is committed and pushed to `main`, so the image has its
    public `raw.githubusercontent.com` link.

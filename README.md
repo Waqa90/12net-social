@@ -20,20 +20,30 @@ permanent URL.
 ├── campaigns/                # Images and copy reused across a campaign
 │   ├── hospitality-outreach/     # Hotels/resorts: free CCTV/WiFi site check
 │   └── google-reviews/           # Asking customers for Google reviews
-├── brand/                    # Logos, colours, voice, stock photos
-│   ├── logos/
-│   ├── photos/
-│   └── brand-guide.md
+├── brand/                    # The brand standard
+│   ├── logos/                    # logo-full, logo-white, logo-icon, logo-square-1080
+│   ├── photos/                   # Real job photos for reuse
+│   ├── brand-guide.md            # Colours, fonts, logo rules, voice, sizes
+│   └── tokens.json               # Same colours/fonts as data for scripts
 ├── templates/                # Starter files to copy for new posts
 │   ├── post-template.md
 │   ├── captions.md
-│   └── images/
+│   └── images/post-frame-1080.png  # Branded 1080×1080 frame
 ├── docs/
+│   ├── brand-sop.md          # SOP: keeping every post on-brand
 │   ├── workflow.md           # Idea → image → approval → Buffer → posted
 │   └── naming.md             # File and folder naming rules
 └── scripts/
     └── new-post.sh           # Creates a new post folder from the template
 ```
+
+## Brand at a glance
+
+| Gold | Espresso Brown | Cream | Ink |
+|------|----------------|-------|-----|
+| `#F59E0B` header | `#332519` footer | `#F4EEE3` body | `#2E2318` text |
+
+Font: Arial / Liberation Sans. Every post follows [docs/brand-sop.md](docs/brand-sop.md).
 
 ## Image links for Buffer
 
