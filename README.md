@@ -31,10 +31,12 @@ permanent URL.
 │   └── images/post-frame-1080.png  # Branded 1080×1080 frame
 ├── docs/
 │   ├── brand-sop.md          # SOP: keeping every post on-brand
+│   ├── no-duplicates-sop.md  # SOP: every post goes out once
 │   ├── workflow.md           # Idea → image → approval → Buffer → posted
 │   └── naming.md             # File and folder naming rules
 └── scripts/
-    └── new-post.sh           # Creates a new post folder from the template
+    ├── new-post.sh           # Creates a new post folder from the template
+    └── check-duplicate.sh    # Stops the same image being posted twice
 ```
 
 ## Brand at a glance

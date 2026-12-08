@@ -10,6 +10,8 @@ pillar: proof-of-work      # proof-of-work | tip | offer | story
 campaign: none              # e.g. hospitality-outreach, google-reviews
 images:
   - image-1.jpg
+image_sha256:               # From scripts/check-duplicate.sh
+repost_of:                  # Only for a deliberate repost
 buffer_post_id:             # Filled in once scheduled
 posted_links:               # Links to the live posts
 ---
@@ -36,6 +38,13 @@ Slightly more formal version here.
 - [ ] One clear call to action
 - [ ] Client privacy respected
 - [ ] Spelling checked
+
+## Duplicate check (docs/no-duplicates-sop.md)
+
+- [ ] check-duplicate.sh: no match (or repost approved)
+- [ ] No similar post in last 14 days (or approved)
+- [ ] Buffer queue + sent list checked, no match
+- [ ] Buffer IDs recorded and pushed right after scheduling
 
 ## Notes
 
